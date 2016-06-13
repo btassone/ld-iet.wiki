@@ -1,7 +1,6 @@
 1. Create your callable function in a php file under src/resources/Settings/AjaxHandlers
     
     use CorduroyBeach\Whatever\Whatever;
-
     return function() {
         // Code goes here...
     }
